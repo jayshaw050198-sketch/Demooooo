@@ -4,7 +4,7 @@ const app = express();
 app.use(express.json());
 app.use(
   cors({
-    origin: "https://frontend-iota-khaki-23.vercel.app/",
+    origin: "demooo-frontend.vercel.app",
     credentials: true,
   }),
 );
