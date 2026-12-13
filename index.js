@@ -5,7 +5,7 @@ const app = express();
 app.use(express.json());
 app.use(
   cors({
-    origin: ["http://localhost:5173", "https://vercel.app"],
+    origin: ["http://localhost:5173", "https://demooo-frontend.vercel.app/"],
     credentials: true,
   })
 );
@@ -27,8 +27,8 @@ app.post("/login", (req, res) => {
 });
 
 // Keep app.listen for local development, export app for Vercel
-if (process.env.NODE_ENV !== "production") {
+ 
   app.listen(8000, () => console.log("Server running on port 8000"));
-}
+
 
 module.exports = app;
